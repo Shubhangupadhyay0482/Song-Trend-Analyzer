@@ -1,0 +1,6 @@
+dataset,raw_rows,processed_rows,columns,raw_size_bytes
+artists.csv,121,120,8,6996
+audio_features.csv,500,500,13,35545
+countries.csv,5,5,4,204
+daily_charts.csv,146000,145995,8,7210995
+tracks.csv,500,500,10,40046

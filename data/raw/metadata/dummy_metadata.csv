@@ -1,0 +1,4 @@
+track_id,track_name,artist_name,release_date,genre,popularity,danceability,energy,loudness,speechiness,acousticness,instrumentalness,liveness,valence,tempo,duration_ms
+1,Song A,Artist X,2020-01-01,Pop,80,0.5,0.8,-5.0,0.04,0.3,0.0,0.2,0.6,120.0,210000
+2,Song B,Artist Y,2020-02-15,Rock,70,0.6,0.7,-6.0,0.03,0.4,0.0,0.1,0.5,115.0,190000
+

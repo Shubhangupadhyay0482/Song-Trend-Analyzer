@@ -1,0 +1,4 @@
+track_id,track_name,artist_name,position,date,country_code,streams,peak_position,weeks_on_chart
+1,Song A,Artist X,1,2020-01-01,US,1000000,1,10
+2,Song B,Artist Y,5,2020-01-01,IN,500000,3,5
+
